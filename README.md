@@ -2,6 +2,8 @@
 
 CraftMint is a B.Tech team project that explores how artisans in Odisha can showcase traditional crafts, reach buyers directly, and help visitors discover craft villages and workshops. The project was presented under the name SkillCraft.
 
+![CraftMint homepage with traditional crafts and links to explore the collection or hire an artisan](docs/screenshots/homepage.png)
+
 ## What the prototype covers
 
 | Area | Project scope |
@@ -18,6 +20,24 @@ The team also designed a commission and job discovery module. The SkillCraft pre
 The project report describes an image upload flowing from the web app through a Node.js/Express API to a Python/Flask inference service. The service resizes and normalizes the image before a TensorFlow/Keras convolutional neural network predicts one of three labels: **Original**, **Possibly Authentic**, or **Fake**. The frontend returns the prediction and confidence to the user.
 
 The score is a prototype signal for Sambalpuri saree images. Photo quality, lighting, and the variety of examples in the training data affect the result.
+
+## Screenshots
+
+### Shop by category
+
+![CraftMint shop categories for paintings, terracotta, jewelry, and textiles](docs/screenshots/shop-categories.png)
+
+### Cultural tourism
+
+![Craft tourism listings for the Raghurajpur Heritage Walk and the Silver Filigree Masterclass](docs/screenshots/craft-tourism.png)
+
+### Subscription plans
+
+![CraftMint prototype showing Basic, Artisan Pro, and Business plans](docs/screenshots/subscription-plans.png)
+
+### Crafty AI Assistant
+
+<img src="docs/screenshots/crafty-assistant.png" alt="Crafty AI Assistant chat panel with an Odisha heritage greeting" width="360">
 
 ## Project status
 
