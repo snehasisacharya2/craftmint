@@ -45,4 +45,4 @@ This repository is a portfolio case study based on the team’s project report a
 
 ## Team
 
-Tanmaya Kumar Parida, Tarabati Mallick, Snehasish Acharya, and PritiSwagat Behera.
+Snehasish Acharya, Tanmaya Kumar Parida, Tarabati Mallick, and PritiSwagat Behera.
